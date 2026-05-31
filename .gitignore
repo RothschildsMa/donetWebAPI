@@ -1,0 +1,61 @@
+## Ignore Visual Studio temporary files
+.vs/
+bin/
+obj/
+
+## User-specific files
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+## Build results
+[Dd]ebug/
+[Rr]elease/
+
+## NuGet
+packages/
+*.nupkg
+
+## Logs
+*.log
+
+## ASP.NET Scaffolding
+ScaffoldingReadMe.txt
+
+## Rider
+.idea/
+
+## VS Code
+.vscode/
+
+## Environment Variables
+.env
+.env.*
+
+## Database
+*.mdf
+*.ldf
+
+## Publish
+publish/
+
+## Test Results
+TestResults/
+
+## Coverage
+coverage/
+*.coverage
+*.coveragexml
+
+## Playwright
+playwright-report/
+test-results/
+
+## Node
+node_modules/
+dist/
+
+## OS files
+Thumbs.db
+Desktop.ini

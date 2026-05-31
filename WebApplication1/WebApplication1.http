@@ -1,0 +1,6 @@
+@WebApplication1_HostAddress = https://localhost:7082
+
+GET {{WebApplication1_HostAddress}}/api/employees
+Accept: application/json
+
+###
